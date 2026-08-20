@@ -69,7 +69,7 @@ Projeto o sistema sabendo quem vai manter o servidor, porque o servidor também 
 
 ---
 
-## Frente principal 1 — Infraestrutura de TI
+## Infraestrutura de TI
 
 <details open>
 <summary><b>24 anos de infraestrutura que não pode parar</b> · clique para recolher</summary>
@@ -110,7 +110,7 @@ Responsável pela infraestrutura de tecnologia de um município inteiro desde 20
 
 ---
 
-## Frente principal 2 — Desenvolvimento Full Stack
+## Desenvolvimento Full Stack
 
 <details open>
 <summary><b>Aplicações que resolvem um problema real e chegam à produção</b> · clique para recolher</summary>
