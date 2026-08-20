@@ -157,7 +157,7 @@ Construo software para operações que eu conheço por dentro — gestão públi
 
 ---
 
-## Competências de sustentação
+## Competências
 
 <details>
 <summary><b>Docência, gestão e comunicação</b> — o que torna as duas frentes confiáveis em equipe · clique para abrir</summary>
