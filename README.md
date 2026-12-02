@@ -4,7 +4,7 @@
 
 ### Infraestrutura que não cai. Software que entra em produção.
 
-**17 anos** projetando redes, servidores e VPNs — e construindo as aplicações que rodam sobre elas.<br>
+**23+ anos** mantendo sistemas no ar, projetando redes, servidores e VPNs — e construindo as aplicações que rodam sobre elas.<br>
 Chefe de Departamento de TI desde 2003 · Professor técnico de Informática · Minas Gerais, Brasil
 
 [![Site](https://img.shields.io/badge/Site-rodrigodionizio.com.br-0B4F5A?style=for-the-badge)](https://rodrigodionizio.com.br)
